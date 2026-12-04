@@ -121,6 +121,7 @@ Tools for testing, evaluating, and validating AI-powered applications.
 | [Garak](https://github.com/leondz/garak) | LLM vulnerability scanner that probes for hallucinations, data leaks, jailbreaks, and misinformation. | Free (open-source) |
 | [Inspect AI](https://inspect.ai-safety-institute.org.uk) | UK AISI's framework for large-scale LLM evaluations with built-in benchmarks and scorers. | Free (open-source) |
 | [LangTest](https://github.com/JohnLabs/langtest) | Testing library for NLP models covering bias, robustness, accuracy, and fairness across tasks. | Free (open-source) |
+| [agentest](https://github.com/srpadmanabhuni/agentest) | AiEnsured agentest, an Agentic AI Testing platform: asserts on an agent's tool calls, traces and end state; 165 tests, offline. | Free (open-source) |
 | [Synthetic Users](https://www.syntheticusers.com) | AI-powered user testing platform that simulates user behavior for product research and UX testing. | Paid |
 
 > 📖 **Read the full comparison:** [Best AI Testing Tools for Developers](https://devtools-pick.vercel.app/categories/ai-testing)
