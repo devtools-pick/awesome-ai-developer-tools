@@ -102,6 +102,7 @@ Tools for monitoring AI model performance, costs, and quality in production.
 | [Braintrust](https://www.braintrust.dev) | AI evaluation and monitoring platform with real-time logging, scoring, and dataset management. | Free tier / Paid |
 | [PromptLayer](https://promptlayer.com) | Prompt management and monitoring platform. Track API usage, version prompts, and analyze performance. | Free tier / Paid |
 | [Portkey](https://portkey.ai) | AI gateway for routing, fallbacks, caching, and observability across multiple LLM providers. | Free tier / Paid |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React. OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing. | Free (open-source) |
 | [Opik](https://www.comet.com/site/products/opik/) | Open-source LLM evaluation and tracing framework by Comet. | Free (open-source) |
 
 > 📖 **Read the full comparison:** [Best AI Monitoring Tools](https://devtools-pick.vercel.app/categories/ai-monitoring)
