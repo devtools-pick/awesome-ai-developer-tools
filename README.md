@@ -105,6 +105,7 @@ Tools for monitoring AI model performance, costs, and quality in production.
 | [Opik](https://www.comet.com/site/products/opik/) | Open-source LLM evaluation and tracing framework by Comet. | Free (open-source) |
 
 > 📖 **Read the full comparison:** [Best AI Monitoring Tools](https://devtools-pick.vercel.app/categories/ai-monitoring)
+| [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) | Integrations for measuring AI application and agent responses, routing cases for human review, and exporting measurement evidence. | Apache-2.0 integrations; service trial includes 500 observations |
 
 ---
 
